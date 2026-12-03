@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203e44"><link rel="icon" href="/museum.svg" type="image/svg+xml"><title>The Museum of Worlds</title></head>
+<body>
+<main id="game" aria-label="The Museum of Worlds">
+<header><div class="identity"><span class="emblem">✧</span><div><small>THE MUSEUM OF</small><strong>Worlds</strong></div></div><div class="actions"><button id="journal">Journal <kbd>J</kbd></button><button id="sound" aria-pressed="false">Sound off</button><button id="quality" aria-pressed="false">Quality high</button></div></header>
+<div id="place" class="place"></div>
+<aside class="objective"><div class="label">FIELD NOTES</div><p id="objective"></p><div id="progress"></div></aside>
+<div id="markers"></div>
+<div id="notice" role="status"></div>
+<div id="prompt"></div>
+<footer><div id="controls"><kbd>W A S D</kbd> Move <kbd>Drag</kbd> Look <kbd>Space</kbd> Jump / hold to glide <kbd>E</kbd> Interact</div><button id="home">Return to platform</button></footer>
+<div class="touch" aria-label="Touch controls"><div><button data-key="KeyW">↑</button><div><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button></div></div><div><button data-key="Space">Jump</button><button id="touch-e">Interact</button></div></div>
+<dialog id="dialog"><button id="close" aria-label="Close panel">×</button><div id="panel"></div></dialog>
+</main><script type="module" src="/src/main.ts"></script></body></html>
