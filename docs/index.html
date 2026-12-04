@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#203e44"><link rel="icon" href="./assets/museum-CykFDmRR.svg" type="image/svg+xml"><title>The Museum of Worlds</title>  <script type="module" crossorigin src="./assets/index-JjC1SHhU.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-core-BTpXubYa.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-XpXPToPb.css">
+</head>
+<body>
+<main id="game" aria-label="The Museum of Worlds">
+<header><div class="identity"><span class="emblem">✧</span><div><small>THE MUSEUM OF</small><strong>Worlds</strong></div></div><div class="actions"><button id="journal">Journal <kbd>J</kbd></button><button id="sound" aria-pressed="false">Sound off</button><button id="quality" aria-pressed="false">Quality high</button></div></header>
+<div id="place" class="place"></div>
+<aside class="objective"><div class="label">FIELD NOTES</div><p id="objective"></p><div id="progress"></div></aside>
+<div id="markers"></div>
+<div id="notice" role="status"></div>
+<div id="prompt"></div>
+<footer><div id="controls"><span class="keyboard-hint"><kbd>W A S D</kbd> Move <kbd>Drag</kbd> Look <kbd>Space</kbd> Jump / hold to glide <kbd>E</kbd> Interact</span><span class="touch-hint">Drag to look · Hold Jump to glide</span></div><button id="home">Return to platform</button></footer>
+<div class="touch" aria-label="Touch controls"><div><button data-key="KeyW" aria-label="Move forward">↑</button><div><button data-key="KeyA" aria-label="Move left">←</button><button data-key="KeyS" aria-label="Move back">↓</button><button data-key="KeyD" aria-label="Move right">→</button></div></div><div><button data-key="Space">Jump</button><button id="touch-e">Interact</button></div></div>
+<section id="graphics-message" role="alert" hidden><h2 id="graphics-title">Graphics unavailable</h2><p id="graphics-detail"></p><button id="graphics-retry">Reload game</button></section>
+<dialog id="dialog"><button id="close" aria-label="Close panel">×</button><div id="panel"></div></dialog>
+</main><script>
+document.getElementById('graphics-retry').onclick = function () { location.reload(); };
+window.addEventListener('error', function (event) {
+  if (!(event.target instanceof HTMLScriptElement) || event.target.type !== 'module') return;
+  document.getElementById('graphics-title').textContent = 'Game files unavailable';
+  document.getElementById('graphics-detail').textContent = 'The game bundle could not load. Refresh first. If you published this project, check that GitHub Pages is serving the built files.';
+  document.getElementById('graphics-message').hidden = false;
+  document.getElementById('game').classList.add('graphics-lost');
+}, true);
+</script></body></html>
